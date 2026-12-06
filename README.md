@@ -5,14 +5,14 @@
 ![Power Pivot](https://img.shields.io/badge/Power_Pivot-Data_Modeling-orange?style=for-the-badge)
 ![DAX](https://img.shields.io/badge/DAX-Measures-yellow?style=for-the-badge)
 
-## 📌 Project Overview
+##  Project Overview
 An end-to-end Business Intelligence and Data Analytics solution built in **Microsoft Excel** analyzing three years of e-commerce operations (**March 2012 – March 2015**) for an online toy retailer (**Maven Fuzzy Factory**). 
 
 The project transforms raw transactional and web traffic logs—including **1.18M+ pageviews** and **472K+ website sessions**—into an interactive, multi-page executive dashboard covering financial performance, marketing channel attribution, device conversion funnels, and product profitability.
 
 ---
 
-## 🎯 Business Objectives
+##  Business Objectives
 1. **Executive Financial Performance:** Track overall revenue, COGS, gross profit, profit margins, refund impact, and net revenue growth across years and seasons.
 2. **Traffic & Conversion Funnel:** Evaluate session-to-order conversion rates (`CVR`), average order value (`AOV`), and revenue per session (`RPV`).
 3. **Marketing & Device Attribution:** Compare paid vs. organic acquisition channels (`gsearch`, `bsearch`, `socialbook`, `Organic Search`, `Direct`) and analyze `Desktop` vs. `Mobile` user behavior.
@@ -20,7 +20,7 @@ The project transforms raw transactional and web traffic logs—including **1.18
 
 ---
 
-## 🛠️ Technical Architecture & Workflow
+##  Technical Architecture & Workflow
 
 ### 1. Data Extraction & Transformation (Power Query)
 * Handled large-scale data (`website_pageviews.csv` exceeding Excel's 1,048,576 row limit) by loading directly into the **Data Model** via Power Query connections.
@@ -37,7 +37,7 @@ The project transforms raw transactional and web traffic logs—including **1.18
 
 ---
 
-## 📊 Key Metrics & Findings
+##  Key Metrics & Findings
 
 ### Executive Summary (2012 – 2015)
 | Metric | Value | Metric | Value |
@@ -59,7 +59,7 @@ The project transforms raw transactional and web traffic logs—including **1.18
 
 ---
 
-## 💡 Strategic Business Recommendations
+##  Strategic Business Recommendations
 1. **Optimize Mobile Checkout UX:** Mobile traffic accounts for ~31% of sessions (145,844) but converts at only **3.09%** compared to **8.50%** on Desktop. Auditing the mobile cart and payment funnel represents the highest-ROI opportunity to lift revenue without increasing ad spend.
 2. **Diversify Acquisition & Reallocate Ad Spend:** Reduce over-reliance on `gsearch` by scaling high-converting `bsearch` campaigns (7.19% CVR) and investing in SEO (`Organic Search` at 7.51% CVR), while restructuring or pausing underperforming `socialbook` campaigns (3.21% CVR).
 3. **Address Product Quality & Expand Cross-Selling:** Investigate manufacturing/expectation gaps causing the elevated **6.04% refund rate** on *The Birthday Sugar Panda*, and bundle *The Hudson River Mini bear* (1.28% refund rate, 68.36% margin) as a cross-sell add-on to boost `AOV`.
@@ -67,7 +67,7 @@ The project transforms raw transactional and web traffic logs—including **1.18
 
 ---
 
-## 🖼️ Dashboard Preview
+##  Dashboard Preview
 
 ### 1. Executive Overview
 <img width="1896" height="974" alt="Screenshot 2026-12-03 003653" src="https://github.com/user-attachments/assets/32f9e74d-58e4-44af-bbb3-262be11d6a05" />
